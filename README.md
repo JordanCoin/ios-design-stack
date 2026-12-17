@@ -1,7 +1,9 @@
 # iOS Design Stack
 
-Autonomous iOS design pipeline. Give it a prompt, it designs iOS screens in Pencil MCP,
-reviews for taste, builds with XcodeBuildMCP, and iterates until done.
+The front door for designing an iOS screen. Six steps (think, rules, patterns, tokens,
+build, grade), each handing off to the one best skill for it in
+[ios-skills-collection](https://github.com/JordanCoin/ios-skills-collection). Pencil MCP is
+an optional sketching canvas, no longer required.
 
 ## Usage
 
